@@ -1,0 +1,20 @@
+{
+  "on_time_delivery_rate": 61.2267960936558,
+  "dispute_rate": 57.734277948662395,
+  "total_projects": 56.08454052794406,
+  "project_completion_rate": 54.48222173066659,
+  "avg_rating": 53.234116657301506,
+  "payment_delay_rate": 52.252973936080245,
+  "account_age_days": 51.14487731266808,
+  "profile_completeness": 48.98596102820779,
+  "quality_consistency": 48.982607014614125,
+  "revision_rate": 44.49152422182211,
+  "avg_quality_rating": 44.48491530058423,
+  "total_value_handled": 43.98620209197527,
+  "avg_project_value": 41.48577181251851,
+  "avg_communication_rating": 40.48567556189438,
+  "high_value_project_ratio": 40.235409191520084,
+  "avg_response_time": 34.98735691550663,
+  "avg_messages_per_project": 32.35708709123871,
+  "is_verified": 3.2497801242521214
+}

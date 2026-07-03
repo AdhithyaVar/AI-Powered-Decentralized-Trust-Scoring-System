@@ -1,0 +1,71 @@
+{
+  "best_model": "lightgbm",
+  "metrics": {
+    "ridge": {
+      "r2_score": 0.8963714731598165,
+      "mae": 5.622464236320905,
+      "rmse": 7.028469454488207,
+      "cv_mean": 0.8867816937780655,
+      "cv_std": 0.009813925742944653
+    },
+    "gradient_boosting": {
+      "r2_score": 0.9041972493322191,
+      "mae": 5.389192132146694,
+      "rmse": 6.757873980442011,
+      "cv_mean": 0.8874643628162101,
+      "cv_std": 0.008024008219345392
+    },
+    "random_forest": {
+      "r2_score": 0.9060298248623407,
+      "mae": 5.320015768762326,
+      "rmse": 6.692927455151105,
+      "cv_mean": 0.8911610541768915,
+      "cv_std": 0.0093278877614928
+    },
+    "xgboost": {
+      "r2_score": 0.906221513542776,
+      "mae": 5.3589820360009375,
+      "rmse": 6.686097557412479,
+      "cv_mean": 0.8890726438839002,
+      "cv_std": 0.0089784685865252
+    },
+    "lightgbm": {
+      "r2_score": 0.9081509684616189,
+      "mae": 5.329090964992531,
+      "rmse": 6.61695818643365,
+      "cv_mean": 0.8887083919535964,
+      "cv_std": 0.010007563231442076
+    }
+  },
+  "ensemble_weights": {
+    "ridge": 0.19958229643165484,
+    "gradient_boosting": 0.19973594039531767,
+    "random_forest": 0.20056793112780621,
+    "xgboost": 0.20009790595127047,
+    "lightgbm": 0.20001592609395072
+  },
+  "feature_names": [
+    "on_time_delivery_rate",
+    "project_completion_rate",
+    "avg_quality_rating",
+    "quality_consistency",
+    "avg_communication_rating",
+    "avg_response_time",
+    "avg_messages_per_project",
+    "dispute_rate",
+    "payment_delay_rate",
+    "revision_rate",
+    "total_projects",
+    "total_value_handled",
+    "avg_project_value",
+    "account_age_days",
+    "profile_completeness",
+    "is_verified",
+    "avg_rating",
+    "high_value_project_ratio"
+  ],
+  "training_date": "2026-03-21T04:27:54.567890",
+  "xgboost_available": true,
+  "lightgbm_available": true,
+  "version": "2.0-extended"
+}

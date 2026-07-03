@@ -1,0 +1,42 @@
+{
+  "training_date": "2025-11-25T02:27:04.733521",
+  "models": {
+    "trust_scoring": {
+      "best_model": "ridge",
+      "r2_score": 0.7003634886012674,
+      "features": [
+        "on_time_delivery_rate",
+        "project_completion_rate",
+        "avg_quality_rating",
+        "quality_consistency",
+        "avg_communication_rating",
+        "avg_response_time",
+        "avg_messages_per_project",
+        "dispute_rate",
+        "payment_delay_rate",
+        "revision_rate",
+        "total_projects",
+        "total_value_handled",
+        "avg_project_value",
+        "account_age_days",
+        "profile_completeness",
+        "is_verified",
+        "avg_rating",
+        "high_value_project_ratio"
+      ],
+      "training_samples": 3000
+    },
+    "fraud_detection": {
+      "algorithm": "IsolationForest + OneClassSVM",
+      "contamination": 0.1,
+      "training_samples": 3000
+    },
+    "nlp_sentiment": {
+      "algorithm": "VADER",
+      "ready": true
+    }
+  },
+  "phase": "II",
+  "version": "2.0",
+  "status": "production_ready"
+}

@@ -1,0 +1,26 @@
+# Docker ignore file
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
+.env
+.env.local
+*.db
+*.sqlite
+*.sqlite3
+node_modules/
+npm-debug.log*
+dist/
+build/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
