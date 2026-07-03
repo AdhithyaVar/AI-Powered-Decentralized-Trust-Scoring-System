@@ -445,18 +445,6 @@ OVERALL:         █████████░   95%  PRODUCTION READY
 
 ---
 
-## 👥 Team
-
-**Academic Project**
-- **Udhaya Adhithya Varman** (Reg. No: 42731003)
-- **Dhanush S** (Reg. No: 42731018)
-
-**Institution:** Sathyabama Institute of Science and Technology  
-**Department:** Computer Science & Engineering (AI Specialization)  
-**Supervisor:** Mr. R. Sundar, M.E., Ph.D. (Candidate)
-
----
-
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
